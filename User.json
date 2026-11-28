@@ -118,5 +118,11 @@
         "key": "RJ-7X9K-VOID-4826",
         "expirydate": "01-12-2026",
         "Allowoffline": false
+    },
+    {
+        "device_id": "3499cf978a3d4ee9",
+        "key": "Whsjdi",
+        "expirydate": "16-02-2027",
+        "Allowoffline": true
     }
 ]
