@@ -112,5 +112,11 @@
         "key": "Sudh",
         "expirydate": "28-12-2026",
         "Allowoffline": true
+    },
+    {
+        "device_id": "72cc83aa4267395a",
+        "key": "Wosj",
+        "expirydate": "18-01-2027",
+        "Allowoffline": true
     }
 ]
