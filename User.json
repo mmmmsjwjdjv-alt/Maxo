@@ -10,11 +10,5 @@
         "key": "NIGHTWING",
         "expirydate": "22-08-2029",
         "Allowoffline": true
-    },
-    {
-        "device_id": "c0cf48df79c6377e",
-        "key": "RJ-2026-K8W3-N7X5-Q2LP",
-        "expirydate": "24-12-2026",
-        "Allowoffline": false
     }
 ]
