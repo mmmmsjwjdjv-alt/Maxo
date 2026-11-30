@@ -94,11 +94,5 @@
         "key": "Hatlex",
         "expirydate": "26-12-2026",
         "Allowoffline": false
-    },
-    {
-        "device_id": "76fef5e4f7af1f7c",
-        "key": "Nextro",
-        "expirydate": "26-12-2026",
-        "Allowoffline": false
     }
 ]
