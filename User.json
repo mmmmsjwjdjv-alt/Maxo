@@ -106,11 +106,5 @@
         "key": "MAXO",
         "expirydate": "13-09-2300",
         "Allowoffline": true
-    },
-    {
-        "device_id": "45fdcf05d848d47a",
-        "key": "Sudh",
-        "expirydate": "28-12-2026",
-        "Allowoffline": true
     }
 ]
