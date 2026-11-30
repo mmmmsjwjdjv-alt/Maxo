@@ -1,11 +1,5 @@
 [
     {
-        "device_id": "70a17932ba307e94",
-        "key": "DRAGON",
-        "expirydate": "26-07-2029",
-        "Allowoffline": true
-    },
-    {
         "device_id": "9392f983d3c9da0a",
         "key": "FTRODI",
         "expirydate": "28-08-2027",
