@@ -4,5 +4,11 @@
         "key": "Mahan",
         "expirydate": "26-08-2029",
         "Allowoffline": true
+    },
+    {
+        "device_id": "b6dbf2b9bf6f2608",
+        "key": "Gown",
+        "expirydate": "19-02-2027",
+        "Allowoffline": true
     }
 ]
