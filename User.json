@@ -22,5 +22,11 @@
         "key": "RJ-7K9P-X4MW-82QF-L6NZ",
         "expirydate": "31-12-2026",
         "Allowoffline": false
+    },
+    {
+        "device_id": "72bd9636fd701e8f",
+        "key": "Sivdud",
+        "expirydate": "21-01-2027",
+        "Allowoffline": true
     }
 ]
