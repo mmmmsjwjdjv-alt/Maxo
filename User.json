@@ -34,5 +34,11 @@
         "key": "DRAGON SHOP",
         "expirydate": "29-08-2029",
         "Allowoffline": true
+    },
+    {
+        "device_id": "a029ea4e6f642188",
+        "key": "DRA",
+        "expirydate": "29-08-2029",
+        "Allowoffline": true
     }
 ]
