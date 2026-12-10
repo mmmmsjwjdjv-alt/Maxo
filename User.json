@@ -10,11 +10,5 @@
         "key": "DRA",
         "expirydate": "29-08-2029",
         "Allowoffline": true
-    },
-    {
-        "device_id": "d39a99d78e642562",
-        "key": "Woshdifi",
-        "expirydate": "03-01-2027",
-        "Allowoffline": true
     }
 ]
