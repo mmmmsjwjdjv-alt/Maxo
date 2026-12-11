@@ -22,11 +22,5 @@
         "key": "IQHAU",
         "expirydate": "29-01-2027",
         "Allowoffline": true
-    },
-    {
-        "device_id": "355224e3a98e948d",
-        "key": "Amir",
-        "expirydate": "21-03-2027",
-        "Allowoffline": true
     }
 ]
