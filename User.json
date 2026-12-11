@@ -4,5 +4,11 @@
         "key": "355224e3a98e948d",
         "expirydate": "21-03-2027",
         "Allowoffline": true
+    },
+    {
+        "device_id": "f9c78e7e6cb7316b",
+        "key": "MAXO",
+        "expirydate": "21-03-2027",
+        "Allowoffline": true
     }
 ]
