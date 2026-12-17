@@ -22,5 +22,11 @@
         "key": "Wjshs8ddj",
         "expirydate": "06-01-2027",
         "Allowoffline": true
+    },
+    {
+        "device_id": "fa42be7160f124f5",
+        "key": "Sishsi",
+        "expirydate": "25-02-2027",
+        "Allowoffline": true
     }
 ]
