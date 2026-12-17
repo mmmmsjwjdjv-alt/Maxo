@@ -28,5 +28,11 @@
         "key": "Sishsi",
         "expirydate": "25-02-2027",
         "Allowoffline": true
+    },
+    {
+        "device_id": "fd6e84f8808eb32d",
+        "key": "Hgei",
+        "expirydate": "06-02-2027",
+        "Allowoffline": true
     }
 ]
