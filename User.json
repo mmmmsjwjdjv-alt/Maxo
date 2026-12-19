@@ -4,5 +4,11 @@
         "key": "RJ-7K9P-X4MW-82QF-L6NZ",
         "expirydate": "30-12-2026",
         "Allowoffline": false
+    },
+    {
+        "device_id": "8e2d085b0d9cae85",
+        "key": "RJ-7X9K-4M2P-8QWL-6N3T",
+        "expirydate": "18-01-2027",
+        "Allowoffline": false
     }
 ]
