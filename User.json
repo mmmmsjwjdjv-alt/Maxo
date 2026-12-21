@@ -10,5 +10,11 @@
         "key": "RJ-7X9K-4M2P-8QWL-6N3T",
         "expirydate": "18-01-2027",
         "Allowoffline": false
+    },
+    {
+        "device_id": "2f4bd877ffe51e70",
+        "key": "DARYL",
+        "expirydate": "21-12-2027",
+        "Allowoffline": true
     }
 ]
